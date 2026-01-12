@@ -4,7 +4,6 @@
 
 Welcome to the billing system that eats invoices for breakfast. We turn boring PDFs into cold, hard CSVs faster than a pit crew changes tires.
 
-![Chaos Logo](frontend/public/chaos-logo.png)
 
 ## � What's on the Menu?
 
